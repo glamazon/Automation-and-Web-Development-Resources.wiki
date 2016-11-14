@@ -33,3 +33,7 @@
 [Skip the Drive](http://www.skipthedrive.com/)
 
 [Virtual Vocations](https://www.virtualvocations.com/)
+
+# Resume
+
+[Ineedaresu.me](http://ineedaresu.me/#/) - You enter your information and then get a nicely formatted resume
