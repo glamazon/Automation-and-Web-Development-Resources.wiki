@@ -34,6 +34,6 @@ Rithm School [Git and GitHub](Rithm School Git and GitHub)
 
 Udacity [Intro to Java Programming  by  San Jose State University](https://www.udacity.com/course/intro-to-java-programming--cs046)
 
-Alan Richardson has written a book and has a companion website with videos [Java for Testers](http://javafortesters.com/)
+[Java for Testers](http://javafortesters.com/) - Alan Richardson has written a wonderful book with a companion website
 
 ## Selenium Webdriver
