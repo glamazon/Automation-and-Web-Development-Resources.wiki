@@ -12,6 +12,16 @@ You are going to want to learn Git and post code that you write on [GitHub](http
 
 It is more important than ever when applying for any type of QA or web development job that you have a GitHub profile that hosts code you have worked on. I would suggest that you also make sure to well document all the repositories that you create. Many on-line job applications will ask for not only a link to your LinkedIn profile but also a link to your GitHub profile. Keep in mind sending a perspective employer your GitHub profile is not going to be a substitute for a coding interview. It is a great first step to show a potential employers the type of projects you have worked on.
 
+I would recommend doing things in the following order:
+
+1. Create a free GitHub account. If you are unfamiliar with GitHub and how to use it I would then go through a short on-line tutorial to get you familiar with how to use it.
+
+2. Learn your language of choice to use with Selenium Webdriver. For the resources listed here I will be focused on Java as that is what I am learning. As you are learning to code you will want to make sure you are learning to use an IDE (Integrated Development Environment). That is what you will be writing tests in. Eclipse and IntelliJ are two of the more popular ones.
+
+3. Learn Selenium Webdriver.
+
+
+
 # Resources
 
 ## Git/GitHub
