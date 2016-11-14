@@ -24,15 +24,15 @@ I would recommend doing things in the following order:
 
 ## Git/GitHub
 
- GitHub [Intro to GitHub](https://github.github.io/on-demand/intro-to-github/)
+[Intro to GitHub](https://github.github.io/on-demand/intro-to-github/) -  GitHub
 
-Udacity [How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
+[How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775) - Udacity 
 
-Rithm School [Git and GitHub](Rithm School Git and GitHub)
+[Git and GitHub](Rithm School Git and GitHub) - Rithm School 
 
 ## Java
 
-Udacity [Intro to Java Programming  by  San Jose State University](https://www.udacity.com/course/intro-to-java-programming--cs046)
+[Intro to Java Programming  by  San Jose State University](https://www.udacity.com/course/intro-to-java-programming--cs046) - Udacity 
 
 [Java for Testers](http://javafortesters.com/) - Alan Richardson has written a wonderful book with a companion website
 
