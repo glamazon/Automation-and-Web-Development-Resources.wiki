@@ -24,7 +24,7 @@ I would recommend doing things in the following order:
 
 ## Git/GitHub
 
- GitHub has a simple [Hello World exercise](https://guides.github.com/activities/hello-world/) to give you a simple overview.
+ GitHub [Intro to GitHub](https://github.github.io/on-demand/intro-to-github/)
 
 Udacity [How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
 
