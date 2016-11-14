@@ -6,6 +6,8 @@
 
 [Glassdoor](https://www.glassdoor.com)
 
+[LinkedIn Jobs](https://www.linkedin.com/jobs/)
+
 [Dice](http://www.dice.com/)
 
 [The Muse](https://www.themuse.com/)
