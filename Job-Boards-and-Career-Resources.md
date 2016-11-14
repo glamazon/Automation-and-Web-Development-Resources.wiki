@@ -8,8 +8,26 @@
 
 [Dice](http://www.dice.com/)
 
-# Remote Jobs
+[The Muse](https://www.themuse.com/)
+
+[Angel List](https://angel.co/) Note, this site is dedicated to startups
+
+# Remote Jobs (Note these are not limited to just remote jobs)
+
+[Stack Overflow](https://business.stackoverflow.com/talent#)
+
+[GitHub](https://jobs.github.com/positions?description=&location=Remote)
 
 [Working Nomads](http://www.workingnomads.co/jobs)
 
 [remote|OK](https://remoteok.io/)
+
+[Old Geek Jobs](https://oldgeekjobs.com/)
+
+[We Work Remotely](https://weworkremotely.com/)
+
+[Remote.Co](https://remote.co/remote-jobs/)
+
+[Skip the Drive](http://www.skipthedrive.com/)
+
+[Virtual Vocations](https://www.virtualvocations.com/)
