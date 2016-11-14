@@ -8,4 +8,4 @@ This Wiki is designed to be a repository of links to on-line resources for the f
 
 * [Job boards and career resources](https://github.com/glamazon/QA_and_Coding/wiki/Job-Boards-and-Career-Resources)
 
-* Podcasts
+* [Podcasts](https://github.com/glamazon/QA_and_Coding/wiki/Podcasts)
