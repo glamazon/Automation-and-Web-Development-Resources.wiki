@@ -38,6 +38,6 @@ I would recommend doing things in the following order:
 
 ## Selenium Webdriver
 
-[https://compendiumdev.zenler.com/courses/selenium-2-webdriver-basics-with-java](Selenium Webdriver Basics with Java) - Alan Richardson's Webdriver with Java class. As of this writing I believe he has updated it for use with Selenium 3 which has just been released. The course is $229 USD. You can watch some preview videos of the course on the site. I have not yet paid for the class but I plan to. Everything I have every read or watched from Alan is extremely good and very easy to understand and pick up.
+(https://compendiumdev.zenler.com/courses/selenium-2-webdriver-basics-with-java)[Selenium Webdriver Basics with Java] - Alan Richardson's Webdriver with Java class. As of this writing I believe he has updated it for use with Selenium 3 which has just been released. The course is $229 USD. You can watch some preview videos of the course on the site. I have not yet paid for the class but I plan to. Everything I have every read or watched from Alan is extremely good and very easy to understand and pick up.
 
 [The Selenium Guidebook](https://seleniumguidebook.com/) - Dave Haeffner has put together a very comprehensive book and videos. Prices vary depending if you just purchase the book or the book and videos. He has the training available for Java, Ruby, C#, Python and Javascript.
