@@ -14,13 +14,11 @@ It is more important than ever when applying for any type of QA or web developme
 
 I would recommend doing things in the following order:
 
-1. Create a free GitHub account. If you are unfamiliar with GitHub and how to use it I would then go through a short on-line tutorial to get you familiar with how to use it.
+1.  Create a free GitHub account. If you are unfamiliar with GitHub and how to use it I would then go through a short on-line tutorial to get you familiar with how to use it.
 
-1. Learn your language of choice to use with Selenium Webdriver. For the resources listed here I will be focused on Java as that is what I am learning. As you are learning to code you will want to make sure you are learning to use an IDE (Integrated Development Environment). That is what you will be writing tests in. Eclipse and IntelliJ are two of the more popular ones.
+1.  Learn your language of choice to use with Selenium Webdriver. For the resources listed here I will be focused on Java as that is what I am learning. As you are learning to code you will want to make sure you are learning to use an IDE (Integrated Development Environment). That is what you will be using when you are learning to code and write tests in. Eclipse and IntelliJ are two of the more popular ones.
 
-1. Learn Selenium Webdriver.
-
-
+1.  Learn Selenium Webdriver. This will show you how to use Selenium Webdriver with the language of your choice. As I mention above for the sake of the resources listed here it will be mainly focused on Java.
 
 # Resources
 
