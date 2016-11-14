@@ -6,4 +6,4 @@ This Wiki is designed to be a repository of links to on-line resources for the f
 
 * Learning full stack Web Development
 
-* Job boards
+* Job boards and career resources
