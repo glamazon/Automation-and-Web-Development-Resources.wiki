@@ -12,7 +12,7 @@
 
 [The Muse](https://www.themuse.com/)
 
-[Angel List](https://angel.co/) (Note, this site is dedicated to startups)
+[Angel List](https://angel.co/) - Note, this site is dedicated to startups
 
 # Remote Jobs (These are not limited to only remote jobs)
 
