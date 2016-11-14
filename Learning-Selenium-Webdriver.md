@@ -11,3 +11,11 @@ If you are new to programming you want to keep in mind a few things when decidin
 You are going to want to learn Git and post code that you write on [GitHub](https://github.com/). Git is an open source [version control system](https://en.wikipedia.org/wiki/Version_control). It was started by Linus Trovalds, the same guy who created Linux. GitHub is a web-based repository hosting service.
 
 It is more important than ever when applying for any type of QA or web development job that you have a GitHub profile that hosts code you have worked on. I would suggest that you also make sure to well document all the repositories that you create. Many on-line job applications will ask for not only a link to your LinkedIn profile but also a link to your GitHub profile. Keep in mind sending a perspective employer your GitHub profile is not going to be a substitute for a coding interview. It is a great first step to show a potential employers the type of projects you have worked on.
+
+# Resources
+
+## Git/GitHub
+
+## Java
+
+## Selenium Webdriver
