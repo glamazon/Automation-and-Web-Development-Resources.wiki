@@ -6,4 +6,8 @@ If you are new to programming you want to keep in mind a few things when decidin
 
 * If you look at job listings that are asking for Selenium Webdriver knowledge what language do you see the most listings for? For example, if you decide to learn C# and all the job listings in your area are for Java you might want to rethinking learning Java instead.
 
-* Resources? If you are learning a new language do you have easy access to resources to help you? 
+* Resources? If you are learning a new programming language do you have easy access to resources to help you? 
+
+You are going to want to learn Git and post code that you write on GitHub. Git is an open source version control system. It was started by Linus Trovalds, the same guy who created Linux. GitHub is a place where you can store you code and much more. You can create a wiki that goes along with the code for your project.
+
+It is more important than ever when applying for any type of QA or web development job that you have a GitHub profile that hosts code you have worked on. I would suggest that you also make sure to well document all the repositories that you create. Many on-line job applications will ask for not only a link to your LinkedIn profile but also a link to your GitHub profile. Keep in mind sending a perspective employer your GitHub profile is not going to be a substitute for a coding interview. It is a great first step to show a potential employers the type of projects you have worked on.
