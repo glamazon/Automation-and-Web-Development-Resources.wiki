@@ -18,7 +18,7 @@ It is more important than ever when applying for any type of QA or web developme
 
 ### Free
 
-[GitHub](https://guides.github.com/activities/hello-world/) has a simple Hello World exercise to give you a simple overview.
+ GitHub has a simple [Hello World exercise](https://guides.github.com/activities/hello-world/) to give you a simple overview.
 
 
 
