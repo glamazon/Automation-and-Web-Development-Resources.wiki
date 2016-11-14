@@ -24,11 +24,11 @@ I would recommend doing things in the following order:
 
 ## Git/GitHub
 
-### Free
-
  GitHub has a simple [Hello World exercise](https://guides.github.com/activities/hello-world/) to give you a simple overview.
 
+Udacity [How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
 
+Rithm School [Git and GitHub](Rithm School Git and GitHub)
 
 ## Java
 
