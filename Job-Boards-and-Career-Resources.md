@@ -12,7 +12,7 @@
 
 [Angel List](https://angel.co/) (Note, this site is dedicated to startups)
 
-# Remote Jobs (Note these are not limited to just remote jobs)
+# Remote Jobs (These are not limited to only remote jobs)
 
 [Stack Overflow](https://business.stackoverflow.com/talent#)
 
