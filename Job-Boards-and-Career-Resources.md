@@ -38,8 +38,8 @@
 
 [Ineedaresu.me](http://ineedaresu.me/#/) - You enter your information and then get a nicely formatted resume
 
+[Jobscan](https://www.jobscan.co/) - Let's you paste in your resume and a job description of a job you are applying for and tells you if your resume is a good match for the job.
+
 # Interview
 
 [80+ JavaScript Interview Questions and Answers](http://www.developersfan.com/2016/10/80-javascript-interview-questions-and.html)
-
-[Jobscan](https://www.jobscan.co/) - Let's you paste in your resume and a job description of a job you are applying for and tells you if your resume is a good match for the job.
