@@ -32,7 +32,7 @@ I would recommend doing things in the following order:
 
 [Git and GitHub](Rithm School Git and GitHub) - Rithm School
 
-[How  to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github)
+[How  to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) - Kent C. Dodds has made a great free course on egghead.io. After watching this you should feel confident contributing to your first open source project.
 
 ## Java
 
