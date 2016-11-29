@@ -20,6 +20,8 @@ This is a repository of all the useful information I have found on my journey in
 
 ## Fonts
 
+[Google Fonts](https://fonts.google.com/)
+
 ## Git/GitHub
 
 [Intro to GitHub](https://github.github.io/on-demand/intro-to-github/) -  GitHub
