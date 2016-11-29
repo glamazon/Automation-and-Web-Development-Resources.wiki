@@ -1,3 +1,5 @@
 When you are first learning a technical skill, be it test automation, coding or writing documentation a great way to gain real world experience is to contribute to an open source project. While you won't be getting paid as if it were a job you will be gaining invaluable real-world experience that lets you cut your teeth on a project that you can add to your resume. Not only will you be working on honing your technical skill of choice you will get experience working on a team.
 
-[Mozilla](https://whatcanidoformozilla.org)
+[Mozilla](https://whatcanidoformozilla.org) - Mozilla has many different areas across their various offerings that you can contribute to.
+
+[WordPress](https://make.wordpress.org/) - WordPress is one of the most popular open source blogging and content management systems around today. You can contribute in many different areas, be it UX Design, documentation or testing to name a few.
