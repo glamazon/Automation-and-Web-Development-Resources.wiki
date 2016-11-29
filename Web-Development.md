@@ -4,7 +4,17 @@ This is a repository of all the useful information I have found on my journey in
 
 [Free Code Camp](https://www.freecodecamp)
 
+## HTML
+
+## CSS
+
 ## JavaScript
+
+## UX Design
+
+## Stock Photos
+
+## Fonts
 
 ## Git/GitHub
 
