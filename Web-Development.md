@@ -3,3 +3,15 @@ This is a repository of all the useful information I have found on my journey in
 # Full Stack Development Classes (Free or Low Cost)
 
 [Free Code Camp](https://www.freecodecamp)
+
+## JavaScript
+
+## Git/GitHub
+
+[Intro to GitHub](https://github.github.io/on-demand/intro-to-github/) -  GitHub
+
+[How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775) - Udacity 
+
+[Git and GitHub](Rithm School Git and GitHub) - Rithm School
+
+[How  to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) - Kent C. Dodds has made a great free course on egghead.io. After watching this you should feel confident contributing to your first open source project.
