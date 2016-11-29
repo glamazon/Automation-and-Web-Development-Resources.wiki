@@ -35,3 +35,7 @@ This is a repository of all the useful information I have found on my journey in
 [Git and GitHub](Rithm School Git and GitHub) - Rithm School
 
 [How  to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) - Kent C. Dodds has made a great free course on egghead.io. After watching this you should feel confident contributing to your first open source project.
+
+## Miscellaneous
+
+[Awesome List of Awesome Lists](https://github.com/sindresorhus/awesome) - This amazing list has resources for anything tech related you can imagine. What is great about this Awesome List, is only resources are listed that people have actually used and recommend.
