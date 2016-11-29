@@ -1,4 +1,4 @@
-Welcome to the QA_and_Coding wiki!
+Welcome to the Automation-and-Web-Development Resources wiki!
 
 This Wiki is designed to be a repository of links to on-line resources for the following:
 
