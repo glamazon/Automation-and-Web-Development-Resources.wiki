@@ -16,6 +16,8 @@ This is a repository of all the useful information I have found on my journey in
 
 [edX User Experience (UX) Research and Design](https://courses.edx.org/dashboard/programs/10339d1d-239d-4e36-b524-8ce0fdf2d0c0/user-experience-ux-research-and-design) - All the classes in the program are free to take. If you want to get the certificate then you pay $99 for each class.
 
+[Lynda.com](https://www.lynda.com/learning-paths/Web/become-a-user-experience-designer) - UX Designer Learning Path. You get a certificate upon completion. Many public libraries have free membership to Lynda.com. Check to see if yours does. If so, then this is free.
+
 ## Stock Photos
 
 [Unsplash](https://unsplash.com/) - Free
