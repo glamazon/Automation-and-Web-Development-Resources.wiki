@@ -4,6 +4,8 @@ This is a repository of all the useful information I have found on my journey in
 
 [Free Code Camp](https://www.freecodecamp)
 
+[Colt Steele's Web Developer Bootcamp (Udemy)](https://www.udemy.com/the-web-developer-bootcamp/learn/v4/overview) - I can't rave enough about this class. If you want to learn full stack this is a wonderful place to start.
+
 ## HTML
 
 ## CSS
@@ -35,6 +37,8 @@ This is a repository of all the useful information I have found on my journey in
 [Git and GitHub](Rithm School Git and GitHub) - Rithm School
 
 [How  to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) - Kent C. Dodds has made a great free course on egghead.io. After watching this you should feel confident contributing to your first open source project.
+
+## WordPress
 
 ## Miscellaneous
 
