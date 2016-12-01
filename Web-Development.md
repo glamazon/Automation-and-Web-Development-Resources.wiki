@@ -43,3 +43,5 @@ This is a repository of all the useful information I have found on my journey in
 ## Miscellaneous
 
 [Awesome List of Awesome Lists](https://github.com/sindresorhus/awesome) - This amazing list has resources for anything tech related you can imagine. What is great about this Awesome List, is only resources are listed that people have actually used and recommend.
+
+[Free Tech Books](http://www.freetechbooks.com/) - Database of Free / Open Access Online Computer Science Books, Textbooks, and Lecture Notes
