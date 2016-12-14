@@ -34,6 +34,7 @@
 
 [Virtual Vocations](https://www.virtualvocations.com/)
 
+[Remotebase.io](https://remotebase.io/companies)
 # Resume
 
 [Ineedaresu.me](http://ineedaresu.me/#/) - You enter your information and then get a nicely formatted resume
