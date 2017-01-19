@@ -40,7 +40,7 @@ This is a repository of all the useful information I have found on my journey in
 
 [How  to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) - Kent C. Dodds has made a great free course on egghead.io. After watching this you should feel confident contributing to your first open source project.
 
-[Git the Simple Guide] - (http://rogerdudler.github.io/git-guide/)
+[Git the Simple Guide](http://rogerdudler.github.io/git-guide/)
 
 ## WordPress
 
